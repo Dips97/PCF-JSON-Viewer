@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<control xmlns="http://schemas.microsoft.com/xrm/2011/Controls" namespace="pcfjsonviewer" constructor="JsonTableControl" version="1.0.0" control-type="standard">
+  <display-name>JSON Table Control</display-name>
+  <description>Fetches JSON from an API and displays it in a table.</description>
+  <resources>
+    <code path="src/index.ts" order="1" />
+  </resources>
+  <property name="apiUrl" display-name="API URL" description="Endpoint returning a JSON array." of-type="SingleLine.Text" usage="bound" required="true" />
+</control>

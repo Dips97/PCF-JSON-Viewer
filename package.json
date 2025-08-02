@@ -1,0 +1,13 @@
+{
+  "name": "pcf-json-viewer",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "pcf-scripts build",
+    "test": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "pcf-scripts": "^1.12.4",
+    "typescript": "^5.8.3"
+  }
+}
